@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "courses": "Kurse",
+    "login": "Anmelden",
+    "signup": "Registrieren"
+  },
+  "course": {
+    "tag": "Bestseller",
+    "title": "Konversationsflüssigkeit für den Alltag",
+    "meta": "mit Lehrerin Mia Chen",
+    "description": "Dieser Kurs hilft Lernenden, echte Dialoge für Reisen, Arbeit und Alltag zu üben. Schau dir Videos an, mache kurze Übungen und erhalte Schritt für Schritt Feedback.",
+    "duration": "14:30 Gesamtdauer",
+    "guarantee": "30-Tage-Geld-zurück-Garantie",
+    "updated": "Zuletzt aktualisiert am 3. Mai 2026",
+    "price": "49,99 $",
+    "rating": "4,7 Bewertung • 437.412 Bewertungen"
+  },
+  "buttons": {
+    "addToCart": "Zum Warenkorb",
+    "buyNow": "Jetzt kaufen",
+    "enrollNow": "Jetzt anmelden"
+  },
+  "notices": {
+    "addedToCart": "Zum Warenkorb hinzugefügt",
+    "cartDetails": "Deine Artikel warten im Warenkorb und sind bereit für den Checkout."
+  },
+  "review": {
+    "label": "Schülerbewertung",
+    "text": "Die Lektionen sind kurz, klar und die Übungsbeispiele fühlen sich wie echte Gespräche an. Ich kann jetzt bereits nach dem Weg fragen.",
+    "author": "— Aria, 67 Stunden abgeschlossen"
+  },
+  "form": {
+    "joinLabel": "Trage dich in die Warteliste ein",
+    "emailPlaceholder": "Gib deine E-Mail ein",
+    "error": "Dieses Feld ist erforderlich"
+  },
+  "document": {
+    "title": "Einschreibungsbestätigung",
+    "greeting": "Hallo Mia,\nDanke für deine Einschreibung in den Kurs. Dein Platz ist bestätigt und deine erste Lektion ist bereit.",
+    "details": "Kurs: Konversationsflüssigkeit für den Alltag\nStartdatum: 03.05.2026\nZugang: Voller Zugriff auf Kursmaterialien und Community-Support"
+  },
+  "certificate": {
+    "title": "Zertifikat Vorschau",
+    "summary": "Du hast den Kurs am 3. Mai 2026 mit einer Abschlussnote von 92 % abgeschlossen.",
+    "helpText": "Lade dein Zertifikat herunter und teile deinen Fortschritt."
+  }
+}

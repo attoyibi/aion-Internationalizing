@@ -1,0 +1,48 @@
+{
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "login": "Log in",
+    "signup": "Sign up"
+  },
+  "course": {
+    "tag": "Best seller",
+    "title": "Conversation fluency for everyday life",
+    "meta": "with instructor Mia Chen",
+    "description": "This course helps learners practice real-world dialogs for travel, work, and everyday chats. Watch videos, complete quick drills, and get feedback at every step.",
+    "duration": "14:30 total duration",
+    "guarantee": "30-Day Money-Back Guarantee",
+    "updated": "Last updated 3/5/2026",
+    "price": "$49.99",
+    "rating": "4.7 rating • 437,412 ratings"
+  },
+  "buttons": {
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "enrollNow": "Enroll now"
+  },
+  "notices": {
+    "addedToCart": "Added to cart",
+    "cartDetails": "Your items are waiting in the cart, ready for checkout."
+  },
+  "review": {
+    "label": "Student review",
+    "text": "The lessons are short, clear, and the practice examples feel like real conversation. I can already ask for directions with confidence.",
+    "author": "— Aria, 67 hours completed"
+  },
+  "form": {
+    "joinLabel": "Join the waiting list",
+    "emailPlaceholder": "Enter your email",
+    "error": "This field is required"
+  },
+  "document": {
+    "title": "Enrollment confirmation",
+    "greeting": "Hello Mia,\nThank you for enrolling in the course. Your spot is confirmed and your first lesson is ready to start.",
+    "details": "Course: Conversation fluency for everyday life\nStart date: 03/05/2026\nAccess: Full course materials and community support"
+  },
+  "certificate": {
+    "title": "Certificate preview",
+    "summary": "You completed the course on 3/5/2026 with a final score of 92%.",
+    "helpText": "Download your certificate and share your progress."
+  }
+}
